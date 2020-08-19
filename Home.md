@@ -1,4 +1,4 @@
-factorio-tank-pvp
+**factorio-tank-pvp**
 
 팩토리오 1.0 버전에서 만든 바닐라 시나리오. 모드 불필요. 호스트는 헤드리스 서버(headless server, 전용 서버, dedicated server)에서 실행하는 것을 권장합니다. 주기적인 맵 저장은 불필요합니다. 플레이어를 관리할 필요가 없습니다. 완벽하게 방치해도 좋습니다.
 
